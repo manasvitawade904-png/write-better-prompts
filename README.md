@@ -1,4 +1,4 @@
-: Write Better Prompts
+WRITE BETTER PROMPT
 
 Project Overview
 
